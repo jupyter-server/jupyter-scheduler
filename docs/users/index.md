@@ -110,3 +110,7 @@ The job definition detail page displays information about one job definition. It
 You can run a new job based on the input file snapshot by clicking the "Run Job" button on top of the detail view.
 
 !["Action buttons in job definition detail view"](./images/actions_definition_details.png)
+
+#### Updating the input file snapshot
+
+To change the notebook used by an existing job definition, open the job definition detail page and click "Edit Job Definition". In the "Input file snapshot" field, drag a notebook from the file browser and drop it into the field. Click "Save Changes". New jobs created by the job definition use the updated snapshot.
