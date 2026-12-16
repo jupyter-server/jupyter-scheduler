@@ -38,7 +38,9 @@ JupyterLab 3 reached its end of maintenance date on May 15, 2024. As a result, w
 
 ## Use
 
-Jupyter Scheduler runs Jupyter notebooks in the background, either once or on a schedule. You can create _jobs_ (single run of an individual notebook) and _job definitions_ (scheduled recurring notebook jobs). When the scheduler runs your notebook, it makes a copy of the input file. The scheduler uses unique names for the input and output files so that rerunning the same notebook produces new files every time.
+Jupyter Scheduler runs Jupyter notebooks in the background, either once or on a schedule. You can create _jobs_ (single run of an individual notebook) and _job definitions_ (scheduled recurring notebook jobs).
+
+When you create a job or job definition, Jupyter Scheduler saves a snapshot of the selected input notebook. The snapshot is immutable and is used for that job or for every job created by that job definition. Changes you make to the original notebook after creating the job or job definition do not update the snapshot. To run a modified notebook, create a new job or job definition, or update the input file snapshot of an existing job definition. The scheduler uses unique names for the input and output files so that rerunning the same notebook produces new files every time.
 
 ### Creating a job or job definition
 
