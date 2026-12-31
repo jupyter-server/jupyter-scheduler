@@ -8,7 +8,9 @@ For installation and usage instructions, please refer to our {doc}`user's guide 
 
 You can configure the server extension to replace the Scheduler server API,
 replace the execution engine, re-create the database tables, and select a
-database path.
+database path. For more information on configuring Jupyter Server with config
+files and command-line options, see the [Jupyter Server configuration
+documentation](https://jupyter-server.readthedocs.io/en/latest/other/full-config.html#config-file-and-command-line-options).
 
 ### drop_tables
 
